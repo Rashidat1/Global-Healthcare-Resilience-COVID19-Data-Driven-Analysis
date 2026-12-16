@@ -1,4 +1,6 @@
 # Global-Healthcare-Resilience-COVID19-Data-Driven-Analysis (Tools: SQL, PowerBi)
+<img width="506" height="299" alt="image" src="https://github.com/user-attachments/assets/36817e78-753c-455e-8236-94d5957cd30c" />
+
 A Data-Driven Assessment of Healthcare Capacity, Vulnerability, Response Capability and Pandemic Resilience.
 
 # Problem Statement:
