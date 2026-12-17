@@ -1,4 +1,4 @@
-# Global-Healthcare-Resilience-COVID19-Data-Driven-Analysis (Tools: SQL, PowerBi)
+# Global Healthcare Resilience -COVID19-Data-Driven-Analysis (Tools: SQL, PowerBi)
 <img width="506" height="299" alt="image" src="https://github.com/user-attachments/assets/36817e78-753c-455e-8236-94d5957cd30c" />
 
 A Data-Driven Assessment of Healthcare Capacity, Vulnerability, Response Capability and Pandemic Resilience.
@@ -13,6 +13,16 @@ The objective of this analysis is to use data to better understand healthcare re
 # Data Overview and Analytical Framework
 <img width="1299" height="703" alt="image" src="https://github.com/user-attachments/assets/8d484b7e-2a2b-4bd8-895e-6f58e1b3c7f1" />
 
+The analysis was built on a comprehensive global dataset containing approximately 535,000 observations across 239 countries and six continents between 2020 and 2025.
+The dataset combines:
+Epidemiological indicators
+Healthcare capacity metrics
+Vaccination data
+Testing data
+Government response measures
+Socioeconomic indicators
+This breadth of information allowed me to assess resilience from multiple dimensions rather than relying on a single measure.
+
 # SQL Architecture and Data Cleaning & Transformation
 <img width="1307" height="633" alt="image" src="https://github.com/user-attachments/assets/e02035bd-0769-4931-84af-706787bb13ce" />
 <img width="1316" height="752" alt="image" src="https://github.com/user-attachments/assets/d9d75845-40ad-4d23-878f-3ff0d11b2282" />
@@ -25,17 +35,24 @@ The objective of this analysis is to use data to better understand healthcare re
 2. <img width="929" height="508" alt="image" src="https://github.com/user-attachments/assets/395bb85a-754a-48c0-963d-3cf26381c911" />
 3. <img width="930" height="506" alt="image" src="https://github.com/user-attachments/assets/2989bf67-a3d0-4db9-8cd5-29acc42c143e" />
 
+After analyzing the disease burden, healthcare strain, healthcare capacity, vaccination, testing and reporting indicators across countries and regions. The results suggest that healthcare pressure and mortality were unevenly distributed around the world. Countries with stronger healthcare capacity often appeared better positioned to absorb strain, while vaccination coverage frequently coincided with better outcomes but did not fully explain them. It was also found that differences in data completeness affect the confidence of resilience assessments. Overall, the evidence suggests that resilience is not driven by a single factor, but by the interaction of multiple capabilities working together.
+
 # Recommendations
 
-Strengthen healthcare surge capacity.
+**Strengthen healthcare surge capacity:**
+Countries with stronger healthcare infrastructure generally appeared better positioned to manage healthcare pressure during major outbreak periods. Investments in beds, workforce capacity and emergency preparedness may help improve resilience during future crises.
 
-Improve surveillance and testing systems.
+**Improve surveillance and testing systems:**
+Improving testing and monitoring capabilities may help health systems identify emerging pressures earlier and respond more effectively.
 
-Sustain vaccination readiness.
+**Sustain vaccination readiness:**
+Vaccination appears to be an important component of resilience. While it does not fully explain differences in outcomes, maintaining vaccination readiness may improve a system's ability to respond during future health emergencies.
 
-Prioritise investment in lower-capacity regions.
+**Prioritise investment in lower-capacity regions:**
+Not all countries face the same level of vulnerability. Targeted investment may provide greater impact when focused on regions experiencing higher strain, lower capacity or greater resilience risk.
 
-Improve Data Infrastructure.
+**Improve Data Infrastructure:**
+Data quality emerged as an important finding in its own right. Better reporting supports better decision-making, improves situational awareness and strengthens future resilience assessments.
 
 # Key Take-aways of analysis
 ***The analysis suggests that healthcare resilience cannot be explained by a single indicator. European countries experienced the highest observed healthcare-system strain, while South America recorded the highest mortality burden.***
